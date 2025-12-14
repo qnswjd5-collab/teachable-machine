@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>MBTI 관상 테스트</title>
+<link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>MBTI 관상 테스트</h1>
+
+    <input type="file" id="imageInput" accept="image/*">
+
+    <div class="image-preview">
+        <img id="uploadedImage" src="intro.png" alt="미리보기 이미지">
+        <div id="result" class="result"></div>
+    </div>
+</div>
+
+<!-- Teachable Machine 라이브러리 -->
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+<script src="myjs.js"></script>
+
+</body>
+</html>
